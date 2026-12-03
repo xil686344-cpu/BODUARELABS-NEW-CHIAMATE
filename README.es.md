@@ -4,6 +4,8 @@
 
 ![Chiamate: números dentro, devoluciones hechas](docs/screenshot-chiamate-es.png)
 
+![Demo Chiamate: añade, vencidas primero, llama, exporta — paso a paso](docs/demo-chiamate-es.gif)
+
 Web app, tu **agenda de llamadas local**: a quién llamar, cuándo y por qué — primero vencidas e inminentes, llamada con un toque, notas dictadas en vivo, resultado registrado, ICS al calendario y CSV al archivo. Todos los datos quedan en tu dispositivo. Funciona en **Mac, PC, iOS y Android**. ★ BoduareLabs ©.
 
 ## Funciones
