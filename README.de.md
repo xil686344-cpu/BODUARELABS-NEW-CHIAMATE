@@ -4,6 +4,8 @@
 
 ![Chiamate: Nummern rein, Rückrufe erledigt](docs/screenshot-chiamate-de.png)
 
+![Chiamate-Demo: hinzufügen, Überfällige zuerst, anrufen, exportieren — Schritt für Schritt](docs/demo-chiamate-de.gif)
+
 Web-App, deine **lokale Anruf-Agenda**: wen anrufen, wann und warum — zuerst Überfällige und Anstehende, Anruf per Fingertipp, live diktierte Notizen, Ergebnis festgehalten, ICS in den Kalender und CSV ins Archiv. Alle Daten bleiben auf deinem Gerät. Läuft auf **Mac, PC, iOS und Android**. ★ BoduareLabs ©.
 
 ## Funktionen
