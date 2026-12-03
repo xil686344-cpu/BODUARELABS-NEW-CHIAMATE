@@ -4,6 +4,8 @@
 
 ![Chiamate: numbers in, callbacks done](docs/screenshot-chiamate-en.png)
 
+![Chiamate demo: add, overdue first, call, export — step by step](docs/demo-chiamate-en.gif)
+
 Web app, your **local call agenda**: who to call, when and why — overdue and upcoming first, one-tap dialing, live-dictated notes, outcome log, ICS for the calendar and CSV for the archive. All data stays on your device. Runs on **Mac, PC, iOS and Android**. ★ BoduareLabs ©.
 
 ## Features
