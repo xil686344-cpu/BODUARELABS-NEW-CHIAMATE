@@ -4,6 +4,8 @@
 
 ![Chiamate : numéros dedans, rappels effectués](docs/screenshot-chiamate-fr.png)
 
+![Démo Chiamate : ajoutez, en retard d'abord, appelez, exportez — pas à pas](docs/demo-chiamate-fr.gif)
+
 Web app, votre **agenda d’appels local** : qui appeler, quand et pourquoi — d’abord les en retard et les imminents, appel en un geste, notes dictées en direct, résultat noté, ICS vers le calendrier et CSV pour l’archive. Toutes les données restent sur votre appareil. Fonctionne sur **Mac, PC, iOS et Android**. ★ BoduareLabs ©.
 
 ## Fonctionnalités
