@@ -4,6 +4,8 @@
 
 ![Chiamate: numeri dentro, richiamate fatte](docs/screenshot-chiamate-it.png)
 
+![Demo Chiamate: aggiungi, scadute prima, chiama, esporta — passo passo](docs/demo-chiamate-it.gif)
+
 Web app, la tua **agenda chiamate locale**: chi chiamare, quando e perché — prima scadute e imminenti, chiamata in un tap, note dettate dal vivo, esito registrato, ICS per il calendario e CSV per l'archivio. Tutti i dati restano sul tuo dispositivo. Gira su **Mac, PC, iOS e Android**. ★ BoduareLabs ©.
 
 ## Funzioni
